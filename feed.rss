@@ -5,9 +5,21 @@
     <link>https://kinocoders.github.io/jer/</link>
     <atom:link href="https://kinocoders.github.io/jer/feed.rss" rel="self" type="application/rss+xml"/>
     <description>Chat archives from The Quartering streams.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 20:22:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:16:20 GMT</lastBuildDate>
     <language>en</language>
     <generator>Lume 3.3.3</generator>
+    <item>
+      <title>The Amfest DEBACLE- Conservative Civil War</title>
+      <link>https://kinocoders.github.io/jer/streams/TheQuartering-453702018-20261221/</link>
+      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-453702018-20261221/</guid>
+      <description>
+        Chat archive and stats for The Quartering's Rumble stream of 21 Dec 2026: 1,005 messages from 104 chatters in 2h 7m. 6 mutes and 3 rants ($3.00).
+      </description>
+      <content:encoded>
+        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 21 Dec 2026: 1,005 messages from 104 chatters in 2h 7m. 6 mutes and 3 rants ($3.00).]]>
+      </content:encoded>
+      <pubDate>Mon, 21 Dec 2026 18:06:37 GMT</pubDate>
+    </item>
     <item>
       <title>PLANES FALLING FROM THE SKY, NYC STOMPING UPDATE, AND E-THOTS VS CONSERVATIVE E-THOTS</title>
       <link>https://kinocoders.github.io/jer/streams/TheQuartering-453057234-20261214/</link>
@@ -581,16 +593,6 @@
         <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 8 Oct 2026: 882 messages from 111 chatters in 3h 53m. 11 mutes.]]>
       </content:encoded>
       <pubDate>Thu, 08 Oct 2026 16:57:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mamdani ATTACKED In The Street, Starbucks Blasted, Gamestop Ripoff Revealed &amp; Cornell 7 Freakout</title>
-      <link>https://kinocoders.github.io/jer/streams/TheQuartering-447449880-20261008/</link>
-      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-447449880-20261008/</guid>
-      <description>Chat archive and stats for The Quartering's Rumble stream of 8 Oct 2026: 255 messages from 58 chatters in 1h 6m. 1 mute.</description>
-      <content:encoded>
-        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 8 Oct 2026: 255 messages from 58 chatters in 1h 6m. 1 mute.]]>
-      </content:encoded>
-      <pubDate>Thu, 08 Oct 2026 15:48:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
