@@ -5,9 +5,19 @@
     <link>https://kinocoders.github.io/jer/</link>
     <atom:link href="https://kinocoders.github.io/jer/feed.rss" rel="self" type="application/rss+xml"/>
     <description>Chat archives from The Quartering streams.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 20:17:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:44:10 GMT</lastBuildDate>
     <language>en</language>
     <generator>Lume 3.3.3</generator>
+    <item>
+      <title>Learning Warrior WOW Forever!</title>
+      <link>https://kinocoders.github.io/jer/streams/TheQuartering-453844450-20261223/</link>
+      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-453844450-20261223/</guid>
+      <description>Chat archive and stats for The Quartering's Rumble stream of 23 Dec 2026: 244 messages from 33 chatters in 3h 9m. 1 mute.</description>
+      <content:encoded>
+        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 23 Dec 2026: 244 messages from 33 chatters in 3h 9m. 1 mute.]]>
+      </content:encoded>
+      <pubDate>Wed, 23 Dec 2026 04:32:15 GMT</pubDate>
+    </item>
     <item>
       <title>Brutal New Subway Attack, State Of Emergency Declared, Christmas Karen Roasted &amp; More</title>
       <link>https://kinocoders.github.io/jer/streams/TheQuartering-453801638-20261222/</link>
@@ -581,18 +591,6 @@
         <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 12 Oct 2026: 1,233 messages from 174 chatters in 1h 27m. 6 mutes and 2 rants ($6.00).]]>
       </content:encoded>
       <pubDate>Mon, 12 Oct 2026 17:46:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>ICE Wastes Criminal, Cornell 7 Accuser Just SCREWED UP HUGE, Livestreamed Execution Meltdown</title>
-      <link>https://kinocoders.github.io/jer/streams/TheQuartering-447535312-20261009/</link>
-      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-447535312-20261009/</guid>
-      <description>
-        Chat archive and stats for The Quartering's Rumble stream of 9 Oct 2026: 609 messages from 114 chatters in 1h 12m. 13 mutes and 1 rant ($9.29).
-      </description>
-      <content:encoded>
-        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 9 Oct 2026: 609 messages from 114 chatters in 1h 12m. 13 mutes and 1 rant ($9.29).]]>
-      </content:encoded>
-      <pubDate>Fri, 09 Oct 2026 17:03:22 GMT</pubDate>
     </item>
   </channel>
 </rss>
