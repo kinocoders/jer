@@ -5,9 +5,21 @@
     <link>https://kinocoders.github.io/jer/</link>
     <atom:link href="https://kinocoders.github.io/jer/feed.rss" rel="self" type="application/rss+xml"/>
     <description>Chat archives from The Quartering streams.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:48:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:29:43 GMT</lastBuildDate>
     <language>en</language>
     <generator>Lume 3.3.3</generator>
+    <item>
+      <title>Lindsay Clancy Just Got A HUGE WIN, Another White Man Killed By Black Thug On Train, &amp; More</title>
+      <link>https://kinocoders.github.io/jer/streams/TheQuartering-454642982-20261230/</link>
+      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-454642982-20261230/</guid>
+      <description>
+        Chat archive and stats for The Quartering's Rumble stream of 30 Dec 2026: 1,398 messages from 118 chatters in 1h 22m. 8 mutes and 2 rants ($4.00).
+      </description>
+      <content:encoded>
+        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 30 Dec 2026: 1,398 messages from 118 chatters in 1h 22m. 8 mutes and 2 rants ($4.00).]]>
+      </content:encoded>
+      <pubDate>Wed, 30 Dec 2026 19:05:23 GMT</pubDate>
+    </item>
     <item>
       <title>WOW Dungeons &amp; Learning Warrior</title>
       <link>https://kinocoders.github.io/jer/streams/TheQuartering-454569136-20261230/</link>
@@ -581,18 +593,6 @@
         <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 15 Oct 2026: 405 messages from 50 chatters in 1h 54m. 4 mutes.]]>
       </content:encoded>
       <pubDate>Thu, 15 Oct 2026 22:01:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>Livestreamed Firing Squad CANCELLED, Cornell Jane Doe In Hiding Now, Ilhan Omar Starts REAL Panic</title>
-      <link>https://kinocoders.github.io/jer/streams/TheQuartering-448004102-20261015/</link>
-      <guid isPermaLink="false">https://kinocoders.github.io/jer/streams/TheQuartering-448004102-20261015/</guid>
-      <description>
-        Chat archive and stats for The Quartering's Rumble stream of 15 Oct 2026: 940 messages from 186 chatters in 1h 52m. 17 mutes and 4 rants ($24.24).
-      </description>
-      <content:encoded>
-        <![CDATA[Chat archive and stats for The Quartering's Rumble stream of 15 Oct 2026: 940 messages from 186 chatters in 1h 52m. 17 mutes and 4 rants ($24.24).]]>
-      </content:encoded>
-      <pubDate>Thu, 15 Oct 2026 17:09:22 GMT</pubDate>
     </item>
   </channel>
 </rss>
